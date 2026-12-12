@@ -1,1 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — AI Lab Analyzer</title>
+    <style>
+        :root {
+            --primary: #087F5B;
+            --primary-dark: #006C4C;
+            --primary-light: #E8F5EF;
+            --bg: #F7FAF8;
+            --card: #FFFFFF;
+            --text: #17231D;
+            --muted: #5C6B63;
+            --border: #E2EAE5;
+            --warning-bg: #FFFBEB;
+            --warning-border: #FDE68A;
+            --warning-text: #92400E;
+        }
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.65;
+        }
+        header {
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+            color: #FFFFFF;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0 0 8px;
+            font-size: 2rem;
+            letter-spacing: -0.02em;
+        }
+        header p {
+            margin: 0;
+            opacity: 0.92;
+            font-size: 0.98rem;
+        }
+        .container {
+            max-width: 820px;
+            margin: -24px auto 48px;
+            padding: 0 16px;
+        }
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 28px 26px;
+            box-shadow: 0 6px 24px rgba(8, 127, 91, 0.06);
+        }
+        .meta {
+            display: inline-block;
+            background: var(--primary-light);
+            color: var(--primary-dark);
+            font-weight: 600;
+            font-size: 0.85rem;
+            padding: 6px 12px;
+            border-radius: 999px;
+            margin-bottom: 18px;
+        }
+        h2 {
+            color: var(--primary-dark);
+            font-size: 1.25rem;
+            margin-top: 28px;
+            margin-bottom: 10px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 6px;
+        }
+        p, li {
+            color: var(--muted);
+            font-size: 0.97rem;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        strong {
+            color: var(--text);
+        }
+        .disclaimer-box {
+            background: var(--warning-bg);
+            border: 1px solid var(--warning-border);
+            border-radius: 12px;
+            padding: 16px 18px;
+            margin: 20px 0;
+        }
+        .disclaimer-box p {
+            margin: 0;
+            color: var(--warning-text);
+            font-size: 0.94rem;
+        }
+        a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.85rem;
+            margin-top: 28px;
+            padding: 0 16px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Privacy Policy</h1>
+        <p>AI Lab Analyzer — Medical Lab Report Insights</p>
+    </header>
 
+    <main class="container">
+        <div class="card">
+            <span class="meta">Effective Date: December 12, 2026 &nbsp;|&nbsp; Package: com.kodnest.labreport.ai.analyzer</span>
+
+            <p>
+                This Privacy Policy explains how <strong>AI Lab Analyzer</strong> ("we", "our", or "the App")
+                collects, processes, stores, and protects information when you use our Android application.
+                Your privacy and the confidentiality of your health documents are our highest priorities.
+            </p>
+
+            <div class="disclaimer-box">
+                <p>
+                    <strong>Medical Disclaimer:</strong> AI Lab Analyzer is an educational and informational tool only.
+                    It is <strong>NOT a medical device</strong> and does not provide medical diagnosis, clinical advice,
+                    or treatment. Always verify lab results against your official laboratory printout and consult a
+                    licensed healthcare professional for medical decisions.
+                </p>
+            </div>
+
+            <h2>1. Information We Process</h2>
+            <p>AI Lab Analyzer does not require account creation, login, or personal registration. We only process data that you actively choose to submit inside the app:</p>
+            <ul>
+                <li><strong>Uploaded Lab Reports (Images &amp; PDFs):</strong> When you select a report file or capture a photo and confirm analysis, the rendered page image(s) are sent for AI text extraction and health summary generation.</li>
+                <li><strong>Ask AI Questions:</strong> When you use the Ask AI feature, your typed question and the text summary of the report you selected are sent to generate an educational explanation.</li>
+                <li><strong>App Preferences:</strong> Simple local settings such as onboarding completion, AI consent status, and notification toggle are stored locally on your device.</li>
+            </ul>
+
+            <h2>2. Third-Party AI Processing (Google Gemini)</h2>
+            <p>
+                Before your first report analysis, the app asks for your explicit consent. With your permission,
+                report images and Ask AI prompts are transmitted securely over encrypted <strong>HTTPS (TLS)</strong>
+                to the <strong>Google Gemini API</strong> solely to extract test parameters, reference ranges,
+                summaries, and conversational answers.
+            </p>
+            <p>
+                We do not sell, rent, or share your health data with advertisers, data brokers, or unrelated third parties.
+                For more information about how Google handles API data, please review the
+                <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+            </p>
+
+            <h2>3. Local On-Device Storage &amp; Security</h2>
+            <ul>
+                <li><strong>Stored Locally Only:</strong> Your analyzed reports are stored privately inside an on-device Room SQLite database on your phone. We do not maintain our own remote servers storing your medical records.</li>
+                <li><strong>No Cloud Auto-Backup:</strong> Android cloud auto-backup (<code>allowBackup="false"</code>) and unencrypted device-to-device database transfers are explicitly disabled to protect sensitive health records.</li>
+                <li><strong>Encrypted Transit Only:</strong> Cleartext (HTTP) traffic is disabled at the Android network security level; all network communications use HTTPS.</li>
+                <li><strong>Temporary Files Cleanup:</strong> Temporary cached images/PDFs created during upload or export are automatically deleted after processing or periodic cleanup.</li>
+            </ul>
+
+            <h2>4. Permissions Used</h2>
+            <p>AI Lab Analyzer follows strict data minimization and requests only minimal permissions:</p>
+            <ul>
+                <li><strong>Internet (<code>android.permission.INTERNET</code>):</strong> Required to communicate with Google Gemini AI for report analysis and Ask AI answers.</li>
+                <li><strong>No Broad Storage or Camera Runtime Permissions:</strong> The app uses Android's built-in system Document Picker, Photo Picker, and Camera Intent so you explicitly choose only the exact file or photo you wish to analyze.</li>
+            </ul>
+
+            <h2>5. Data Retention &amp; Deletion Rights</h2>
+            <p>You have full control over your stored reports at all times:</p>
+            <ul>
+                <li><strong>Delete a Single Report:</strong> Open any report's <em>Results</em> screen, tap the top-right menu, and choose <strong>Delete Report</strong>.</li>
+                <li><strong>Delete All Data:</strong> Go to <strong>Profile / Settings &rarr; Delete All My Data</strong> to permanently erase every saved report, temporary cached file, and AI consent record from your device.</li>
+                <li><strong>Uninstall:</strong> Uninstalling the app permanently removes all app-private database and preference files from your device.</li>
+            </ul>
+
+            <h2>6. Reporting Inaccurate AI Output</h2>
+            <p>
+                Because AI-generated summaries may occasionally contain inaccuracies, you can flag any report analysis or
+                chat answer directly in the app using <strong>Report inaccurate AI analysis</strong> or
+                <strong>Report AI output</strong>. Submitting feedback is optional and never attaches your lab report files automatically.
+            </p>
+
+            <h2>7. Children's Privacy</h2>
+            <p>
+                AI Lab Analyzer is not directed to children under the age of 13 (or the applicable age of digital consent
+                in your jurisdiction). We do not knowingly collect personal information from children.
+            </p>
+
+            <h2>8. Changes to This Privacy Policy</h2>
+            <p>
+                We may update this Privacy Policy from time to time to reflect improvements to the app or legal/platform
+                requirements. Any updates will be posted on this page with an updated Effective Date.
+            </p>
+
+            <h2>9. Contact Us</h2>
+            <p>
+                If you have questions, concerns, or privacy requests regarding AI Lab Analyzer, please contact us at:<br />
+                <strong>Email:</strong> <a href="mailto:apps.kodnest@gmail.com">apps.kodnest@gmail.com</a><br />
+                <strong>Developer:</strong> KodNest<br />
+                <strong>App Package ID:</strong> <code>com.kodnest.labreport.ai.analyzer</code>
+            </p>
+        </div>
+
+        <footer>
+            &copy; 2026 AI Lab Analyzer. All rights reserved.
+        </footer>
+    </main>
+</body>
+</html>
